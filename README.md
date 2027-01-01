@@ -94,21 +94,6 @@ footer {
 
 <body>
 
-<header>
-<div class="header-inner">
-<a class="brand" href="https://propertyfy.store/">Propertyfy</a>
-
-<nav>
-<a href="https://propertyfy.store/">Home</a>
-<a href="https://propertyfy.store/privacy-policy/#services">Services</a>
-<a href="https://propertyfy.store/privacy-policy/#about">About</a>
-<a href="https://propertyfy.store/privacy-policy/#reviews">Reviews</a>
-<a href="https://propertyfy.store/privacy-policy/#whyus">Why Us</a>
-<a href="https://propertyfy.store/privacy-policy/#contact">Contact</a>
-</nav>
-</div>
-</header>
-
 <main id="content">
 
 <h1>Privacy Policy</h1>
